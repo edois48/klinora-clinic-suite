@@ -1,4 +1,4 @@
-# VitaCore Klinik 5.17 – Kontrol Sonuçları
+# Klinora Klinik 5.17 – Kontrol Sonuçları
 
 ## Bu sürümde düzeltilenler
 - Ziyaretçi Giriş Yap / Kayıt Ol düğmeleri yan yana ve yüksek kontrastlıdır; metinler her iki temada beyaz ve sabit çizilir.

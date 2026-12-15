@@ -1,4 +1,4 @@
-# VitaCore Klinik 5.13 – Yerel Swing masaüstü düzeni
+# Klinora Klinik 5.13 – Yerel Swing masaüstü düzeni
 
 ## Neden bu revizyon?
 5.11 tabanındaki uygulama zaten Java Swing idi; ancak daraltılabilen/gizlenebilen gezinme, hamburger çekmecesi, web vitrini biçimindeki uzun ana sayfa ve kart ağırlıklı yerleşim masaüstü otomasyonundan çok web paneli hissi veriyordu. Bu sürüm görsel referansları değil, masaüstü etkileşim modelini temel alır.

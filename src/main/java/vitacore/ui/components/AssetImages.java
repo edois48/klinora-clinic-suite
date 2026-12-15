@@ -56,7 +56,7 @@ public final class AssetImages {
         BufferedImage out = new BufferedImage(w, h, BufferedImage.TYPE_INT_ARGB);
         Graphics2D g = out.createGraphics(); g.setColor(Tema.turkuazSoluk()); g.fillRoundRect(0,0,w,h,18,18);
         g.setColor(Tema.turkuaz()); g.setFont(new Font("Segoe UI",Font.BOLD,Math.max(16,w/5)));
-        String value = text == null || text.isBlank() ? "VK" : text;
+        String value = text == null || text.isBlank() ? "KL" : text;
         FontMetrics fm=g.getFontMetrics(); g.drawString(value,(w-fm.stringWidth(value))/2,(h+fm.getAscent())/2-3); g.dispose();
         return new ImageIcon(out);
     }

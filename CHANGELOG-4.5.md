@@ -1,8 +1,8 @@
-# VitaCore Klinik 4.5 — Renk ve görsel dil güncellemesi
+# Klinora Klinik 4.5 — Renk ve görsel dil güncellemesi
 
 ## Tasarım yönü
 - Önceki sürümdeki fazla koyu/toprak tonlu görünüm bırakıldı.
-- VitaCore kimliğinin ana ekseni lacivert + medikal mavi + turkuaz olarak güncellendi.
+- Klinora kimliğinin ana ekseni lacivert + medikal mavi + turkuaz olarak güncellendi.
 - Mint, lila, mercan, pembe ve amber; istatistik kartları, durumlar ve ikincil vurgular için destek renkleri olarak tanımlandı.
 - Açık tema daha aydınlık, beyaz yüzeyli ve mavi-gri arka planlı; koyu tema lacivert yüzeyli ve parlak ama kontrollü vurgu renkli hale getirildi.
 - Kampüsüm Nerede'den gelen ördek yeşili/yavru ağzı etkisi marka paletini baskılamayacak şekilde ikincil dokunuşlara çekildi.

@@ -1,4 +1,4 @@
-# VitaCore Klinik 5.13 – Test Sonuçları
+# Klinora Klinik 5.13 – Test Sonuçları
 
 - Java 17 hedefiyle tüm ana ve test kaynakları derlendi.
 - `SelfTest`: 27/27 başarılı (sağlık hesapları, parola uyumluluğu ve açık/koyu tema kontrastları).

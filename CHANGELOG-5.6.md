@@ -1,6 +1,6 @@
-# VitaCore Klinik 5.6 – Arayüz ve gezinme iyileştirmeleri
+# Klinora Klinik 5.6 – Arayüz ve gezinme iyileştirmeleri
 
-- Ana sayfanın altına kurumsal web sitesi düzeninde dört sütunlu footer eklendi: VitaCore Klinik, Hizmetler, Hastalarımız ve İletişim.
+- Ana sayfanın altına kurumsal web sitesi düzeninde dört sütunlu footer eklendi: Klinora Klinik, Hizmetler, Hastalarımız ve İletişim.
 - Footer bağlantıları ilgili uygulama sayfalarına yönlendirilir.
 - Sol gezinme menüsü başlangıçta kapalıdır; üst çubuktaki üç çizgili (☰) düğmeyle açılıp kapatılır.
 - Menü genişliği ve sekme metinleri sabitlendi; dar ekranlarda da sekme isimleri gizlenmez.

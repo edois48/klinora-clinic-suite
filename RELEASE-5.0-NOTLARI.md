@@ -1,4 +1,4 @@
-# VitaCore Klinik 5.0 – Klinik Operasyon Güncellemesi
+# Klinora Klinik 5.0 – Klinik Operasyon Güncellemesi
 
 ## Eklenenler
 - Doktor çalışma takvimi ekranı: branş, gün ve demo müsaitlik filtresi.

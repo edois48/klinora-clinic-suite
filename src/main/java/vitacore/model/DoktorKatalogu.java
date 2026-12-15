@@ -2,7 +2,7 @@ package vitacore.model;
 
 import java.util.*;
 
-/** VitaCore'un 30 hekimlik temel kataloğu; resim dosyaları isim üzerinden sabit eşleşir. */
+/** Klinora'nın 30 hekimlik temel kataloğu; resim dosyaları isim üzerinden sabit eşleşir. */
 public final class DoktorKatalogu {
     public record DoktorSeed(String ad, String unvan, String poliklinik, int fotoNo) {}
     private DoktorKatalogu() {}

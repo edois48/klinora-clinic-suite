@@ -1,4 +1,4 @@
-# VitaCore Klinik 5.18 – Swing panel and usability improvements
+# Klinora Klinik 5.18 – Swing panel and usability improvements
 
 ## Functional changes
 - Poliklinik → Bu Bölümün Hekimleri now filters the doctor list to the selected department. The selected department persists through responsive redraws; Turkish characters and longer/truncated department names are normalized.

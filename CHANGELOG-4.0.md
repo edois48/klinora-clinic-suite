@@ -1,4 +1,4 @@
-# VitaCore Klinik 4.0 — Demo Final Adayı
+# Klinora Klinik 4.0 — Demo Final Adayı
 
 ## Önemli geliştirmeler
 - Ziyaretçi ana sayfasında yalnızca herkese açık gezinme alanları görünür; randevu CTA'sı giriş/kayıt panelini açar.

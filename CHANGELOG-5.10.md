@@ -1,4 +1,4 @@
-# VitaCore Klinik 5.10
+# Klinora Klinik 5.10
 
 - Marka paleti çok renkli, soft ve sofistike hale getirildi: petrol/lacivert, yavru ağzı/mercan, lila/lavanta, turkuaz, mavi, amber, pembe ve mint.
 - Açık/koyu tema yüzeyleri ve metin kontrastları yeniden düzenlendi.

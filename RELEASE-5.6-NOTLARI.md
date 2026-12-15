@@ -1,4 +1,4 @@
-# VitaCore Klinik 5.6
+# Klinora Klinik 5.6
 
 Bu sürüm, kullanıcı geri bildirimleri doğrultusunda ana sayfa alt bilgisini ve gezinme menüsünü yeniler.
 

@@ -4,7 +4,7 @@ import javax.swing.*;
 import java.awt.*;
 import java.awt.event.*;
 
-/** NTP örneğindeki hover efektli özel Swing düğmesinin VitaCore uyarlaması. */
+/** NTP örneğindeki hover efektli özel Swing düğmesinin Klinora uyarlaması. */
 public class ModernButon extends JButton {
     private Color normal, hover, current;
     private final int radius;

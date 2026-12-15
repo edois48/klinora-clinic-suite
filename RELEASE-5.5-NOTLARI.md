@@ -1,11 +1,11 @@
-# VitaCore Klinik Desktop 5.5 – Sürüm Notları
+# Klinora Klinik Desktop 5.5 – Sürüm Notları
 
 Bu sürüm 5.4 üzerine geliştirilmiştir. Önceki ekran tasarımı, Java 17 ve Maven yapısı korunmuştur.
 
 ### Kurulum
 1. ZIP dosyasını çıkarın.
 2. MySQL kullanıyorsanız önce mevcut veritabanınızın yedeğini alın.
-3. `database/VitaCore_Desktop_Kurulum.sql` dosyasını phpMyAdmin SQL sekmesinde çalıştırın.
+3. `database/Klinora_Desktop_Kurulum.sql` dosyasını phpMyAdmin SQL sekmesinde çalıştırın.
 4. `pom.xml` Maven bağımlılıklarını yenileyin ve projeyi Java 17 ile açın.
 5. Uygulamayı başlatın.
 

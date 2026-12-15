@@ -1,4 +1,4 @@
-# VitaCore Klinik 5.3 – Sürüm Notları
+# Klinora Klinik 5.3 – Sürüm Notları
 
 Bu paket 5.3 geliştirme aşamasını temsil eder.
 

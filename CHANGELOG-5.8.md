@@ -1,4 +1,4 @@
-# VitaCore Klinik 5.8
+# Klinora Klinik 5.8
 
 - Ana sayfaya yeni dermokozmetik vitrini ve özgün klinik görseli eklendi.
 - WHO / Dünya Sağlık Örgütü, T.C. Sağlık Bakanlığı ve bilimsel gelişmeler için ayrı hızlı erişim kartları eklendi.

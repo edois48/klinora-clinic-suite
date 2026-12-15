@@ -1,4 +1,4 @@
-# VitaCore Klinik 4.2 — Sofistike tema ve gelişmiş ana panel
+# Klinora Klinik 4.2 — Sofistike tema ve gelişmiş ana panel
 
 ## Görsel sistem
 - Neon ve aşırı doygun tonlar kaldırıldı. Logo ile uyumlu koyu arduvaz/lacivert, adaçayı-turkuaz, duman mavisi, mürdüm, sıcak kil ve amber vurgularına geçildi.

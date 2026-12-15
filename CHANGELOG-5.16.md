@@ -1,4 +1,4 @@
-# VitaCore Klinik 5.16
+# Klinora Klinik 5.16
 
 - Ana sayfada büyük hastane fotoğrafı ve klinik odaklı görsel hiyerarşi.
 - Başhekimlik bilgi kartı ve ayrı Java Swing başhekimlik paneli.

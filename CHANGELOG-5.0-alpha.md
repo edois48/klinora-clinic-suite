@@ -1,9 +1,9 @@
-# VitaCore Klinik 5.0 – geliştirme başlangıç paketi
+# Klinora Klinik 5.0 – geliştirme başlangıç paketi
 
 ## Bu pakette tamamlananlar
 - Ana sayfaya fotoğraflı başhekim tanıtım alanı eklendi.
 - Demo kataloğundaki Prof. Dr. Aylin Demir örnek başhekim olarak gösterilir. Bu atama eğitim/demo verisidir; gerçek kurumsal atama değildir.
-- Başhekim kartında bölüm, biyografi, eğitim kurumu, mezuniyet yılı, uzmanlık kurumu/yılı, önceki görev ve VitaCore'a katılım bilgileri gösterilir.
+- Başhekim kartında bölüm, biyografi, eğitim kurumu, mezuniyet yılı, uzmanlık kurumu/yılı, önceki görev ve Klinora'ya katılım bilgileri gösterilir.
 - Doktor kataloğuna branş, unvan ve metin araması; isim A-Z/Z-A, unvan ve branş sıralaması eklendi.
 - Doktor kartlarında eşleşen fotoğraf ve profil ayrıntıları korunmuştur.
 - Listeleme sonucu filtre sonrası bulunan hekim sayısını gösterir.
