@@ -5,7 +5,7 @@ import javax.swing.border.LineBorder;
 import java.awt.*;
 import java.util.prefs.Preferences;
 
-/** VitaCore 4.5: genç, canlı ama klinik güven hissini koruyan çift temalı tasarım sistemi. */
+/** Klinora 4.5: genç, canlı ama klinik güven hissini koruyan çift temalı tasarım sistemi. */
 public final class Tema {
     private Tema() {}
     private static final Preferences PREFS = Preferences.userNodeForPackage(Tema.class);
@@ -14,7 +14,7 @@ public final class Tema {
     public static void koyuTema(boolean value) { dark = value; PREFS.putBoolean("darkTheme", value); applyDefaults(); }
     public static boolean koyuMu() { return dark; }
 
-    // VitaCore marka dili: çok renkli ama yumuşak ve sofistike.
+    // Klinora marka dili: çok renkli ama yumuşak ve sofistike.
     // Petrol/ördek yeşili ana kimlik; yavru ağzı/mercan, lila, lavanta,
     // turkuaz, gök mavisi, amber ve pembe işlevsel vurgu renkleridir.
     public static Color arkaPlan() { return dark ? rgb(27, 32, 47) : rgb(249, 247, 249); }

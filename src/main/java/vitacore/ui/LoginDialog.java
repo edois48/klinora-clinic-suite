@@ -3,6 +3,7 @@ package vitacore.ui;
 import vitacore.db.DatabaseService;
 import vitacore.model.Oturum;
 import vitacore.ui.components.AssetImages;
+import vitacore.ui.components.ModernButon;
 import vitacore.ui.components.Tema;
 
 import javax.swing.*;
@@ -24,11 +25,11 @@ public class LoginDialog extends JDialog {
     private final Color teal = Tema.turkuaz();
 
     public LoginDialog(Window owner, DatabaseService db, Consumer<Oturum> onSuccess) {
-        this(owner, db, onSuccess, "VitaCore Klinik hesabınıza güvenli şekilde giriş yapın.", false);
+        this(owner, db, onSuccess, "Klinora Klinik hesabınıza güvenli şekilde giriş yapın.", false);
     }
 
     public LoginDialog(Window owner, DatabaseService db, Consumer<Oturum> onSuccess, String purpose, boolean registerFirst) {
-        super(owner, "VitaCore Klinik · Hesap İşlemleri", ModalityType.APPLICATION_MODAL);
+        super(owner, "Klinora Klinik · Hesap İşlemleri", ModalityType.APPLICATION_MODAL);
         Tema.applyDefaults();
         this.db=db; this.onSuccess=onSuccess;
         setDefaultCloseOperation(DISPOSE_ON_CLOSE);
@@ -38,14 +39,14 @@ public class LoginDialog extends JDialog {
         JPanel brand=new JPanel(new FlowLayout(FlowLayout.LEFT,10,0));brand.setOpaque(false);
         brand.add(new JLabel(AssetImages.loadContained("assets/brand/logo-mark.png",60,60,"VK")));
         JPanel brandText=new JPanel();brandText.setOpaque(false);brandText.setLayout(new BoxLayout(brandText,BoxLayout.Y_AXIS));
-        JLabel brandName=new JLabel("VitaCore Klinik");brandName.setForeground(Color.WHITE);brandName.setFont(new Font("Segoe UI",Font.BOLD,21));
+        JLabel brandName=new JLabel("Klinora Klinik");brandName.setForeground(Color.WHITE);brandName.setFont(new Font("Segoe UI",Font.BOLD,21));
         JLabel brandTag=new JLabel("KLİNİK OTOMASYON SİSTEMİ");brandTag.setForeground(Tema.heroAccent());brandTag.setFont(new Font("Segoe UI",Font.BOLD,9));brandText.add(brandName);brandText.add(brandTag);brand.add(brandText);left.add(brand,BorderLayout.NORTH);
         JPanel story=new JPanel();story.setOpaque(false);story.setLayout(new BoxLayout(story,BoxLayout.Y_AXIS));
         story.add(Box.createVerticalGlue());JLabel claim=new JLabel("Sağlığınız");claim.setForeground(Color.WHITE);claim.setFont(new Font("Segoe UI",Font.BOLD,29));
         JLabel claim2=new JLabel("bizim önceliğimiz.");claim2.setForeground(Tema.heroAccent());claim2.setFont(new Font("Segoe UI",Font.BOLD,27));
         story.add(claim);story.add(claim2);story.add(Box.createVerticalStrut(12));
         JLabel desc=new JLabel("<html><div style='width:260px;color:#e3f2f3;font-size:13px;line-height:1.55'>Uzman hekim kadromuz, modern klinik altyapımız ve hasta odaklı yaklaşımımızla yanınızdayız.</div></html>");story.add(desc);story.add(Box.createVerticalStrut(22));
-        JLabel clinicPhoto=new JLabel(AssetImages.load("assets/brand/home-consultation.png",270,190,"VitaCore"));clinicPhoto.setBorder(new LineBorder(Tema.turkuaz(),1,true));story.add(clinicPhoto);story.add(Box.createVerticalGlue());
+        JLabel clinicPhoto=new JLabel(AssetImages.load("assets/brand/klinora-consultation.png",270,190,"Klinora"));clinicPhoto.setBorder(new LineBorder(Tema.turkuaz(),1,true));story.add(clinicPhoto);story.add(Box.createVerticalGlue());
         JLabel note=new JLabel("Güvenilir bakım · Kolay erişim · Bütüncül sağlık");note.setForeground(Tema.heroSubtle());note.setFont(new Font("Segoe UI",Font.PLAIN,10));story.add(note);left.add(story,BorderLayout.CENTER);
 
         JPanel right=new JPanel(new BorderLayout(0,16));right.setBackground(Tema.yuzey());right.setBorder(new EmptyBorder(36,38,28,38));
@@ -98,11 +99,11 @@ public class LoginDialog extends JDialog {
         return ((odd*7-even)%10+10)%10==d[9] && (java.util.Arrays.stream(d,0,10).sum()%10)==d[10];
     }
 
-    private void showMode(boolean register,String purpose){((CardLayout)formHost.getLayout()).show(formHost,register?"register":"login");heading.setText(register?"Hasta hesabı oluştur":"Tekrar hoş geldiniz");subheading.setText(register?"VitaCore Klinik'e katılın.":purpose);message.setText(" ");}
-    private void attemptLogin(){String u=username.getText().trim(),pw=new String(password.getPassword());if(u.equalsIgnoreCase("başhekim"))u="bashekim";if(u.isBlank()||pw.isBlank()){message.setText("Kullanıcı adı ve şifrenizi girin.");return;}try{Oturum session=db.login(u,pw);if(session==null){message.setText("Kullanıcı adı veya şifre hatalı ya da hesap pasif.");return;}dispose();onSuccess.accept(session);}catch(Exception ex){message.setText("Giriş yapılamadı. MySQL'i başlatıp database/VitaCore_Desktop_Kurulum.sql dosyasını içe aktarın. Ayrıntı: "+ex.getMessage());}}
+    private void showMode(boolean register,String purpose){((CardLayout)formHost.getLayout()).show(formHost,register?"register":"login");heading.setText(register?"Hasta hesabı oluştur":"Tekrar hoş geldiniz");subheading.setText(register?"Klinora'ya katılın.":purpose);message.setText(" ");}
+    private void attemptLogin(){String u=username.getText().trim(),pw=new String(password.getPassword());if(u.equalsIgnoreCase("başhekim"))u="bashekim";if(u.isBlank()||pw.isBlank()){message.setText("Kullanıcı adı ve şifrenizi girin.");return;}try{Oturum session=db.login(u,pw);if(session==null){message.setText("Kullanıcı adı veya şifre hatalı ya da hesap pasif.");return;}dispose();onSuccess.accept(session);}catch(Exception ex){message.setText("Giriş yapılamadı. MySQL'i başlatıp database/Klinora_Desktop_Kurulum.sql dosyasını içe aktarın. Ayrıntı: "+ex.getMessage());}}
     private JPanel field(String label,JComponent input){JPanel p=new JPanel(new BorderLayout(0,6));p.setOpaque(false);p.setMaximumSize(new Dimension(Integer.MAX_VALUE,68));JLabel l=new JLabel(label);l.setForeground(Tema.ikincil());l.setFont(new Font("Segoe UI",Font.BOLD,11));p.add(l,BorderLayout.NORTH);p.add(input,BorderLayout.CENTER);return p;}
     private void styleField(JComponent f){f.setFont(Tema.normal());f.setForeground(Tema.metin());f.setBackground(Tema.yuzey2());f.setBorder(new CompoundBorder(new LineBorder(Tema.kenarlik(),1,true),new EmptyBorder(9,10,9,10)));f.setPreferredSize(new Dimension(220,42));f.setMaximumSize(new Dimension(Integer.MAX_VALUE,42));if(f instanceof JTextField t)t.setCaretColor(Tema.turkuaz());}
-    private JButton primary(String text){JButton b=new JButton(text);b.setForeground(Tema.koyuMu()?new Color(25,39,43):Color.WHITE);b.setBackground(teal);b.setFont(new Font("Segoe UI",Font.BOLD,13));b.setBorder(new EmptyBorder(13,18,13,18));b.setFocusPainted(false);b.setAlignmentX(Component.LEFT_ALIGNMENT);b.setMaximumSize(new Dimension(Integer.MAX_VALUE,48));b.setCursor(Cursor.getPredefinedCursor(Cursor.HAND_CURSOR));return b;}
+    private JButton primary(String text){JButton b=new ModernButon(text,teal,teal.darker());b.setForeground(Tema.koyuMu()?new Color(25,39,43):Color.WHITE);b.setFont(new Font("Segoe UI",Font.BOLD,13));b.setAlignmentX(Component.LEFT_ALIGNMENT);b.setMaximumSize(new Dimension(Integer.MAX_VALUE,48));return b;}
     private void link(JButton b){b.setForeground(Tema.turkuaz());b.setFont(new Font("Segoe UI",Font.BOLD,11));b.setBorderPainted(false);b.setContentAreaFilled(false);b.setFocusPainted(false);}
     private void connectionDialog(){JTextField host=new JTextField(db.getConfig().getHost()),port=new JTextField(db.getConfig().getPort()),database=new JTextField(db.getConfig().getDatabase()),user=new JTextField(db.getConfig().getUsername());JPasswordField pass=new JPasswordField(db.getConfig().getPassword());JPanel p=new JPanel(new GridLayout(0,2,8,8));p.add(new JLabel("Sunucu"));p.add(host);p.add(new JLabel("Port"));p.add(port);p.add(new JLabel("Veritabanı"));p.add(database);p.add(new JLabel("Kullanıcı"));p.add(user);p.add(new JLabel("Şifre"));p.add(pass);if(JOptionPane.showConfirmDialog(this,p,"MySQL bağlantı ayarları",JOptionPane.OK_CANCEL_OPTION)==JOptionPane.OK_OPTION){try{db.getConfig().setHost(host.getText());db.getConfig().setPort(port.getText());db.getConfig().setDatabase(database.getText());db.getConfig().setUsername(user.getText());db.getConfig().setPassword(new String(pass.getPassword()));db.getConfig().save();message.setText("Bağlantı ayarları kaydedildi.");}catch(Exception ex){message.setText(ex.getMessage());}}}
 }

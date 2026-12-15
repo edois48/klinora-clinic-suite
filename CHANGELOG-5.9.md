@@ -1,4 +1,4 @@
-# VitaCore Klinik 5.9
+# Klinora Klinik 5.9
 
 - Hamburger menüsü ve gezinme panelinde her iki temada da beyaz yüzey/okunamayan metin sorunu giderildi. Menü paneli, viewport ve scroll pane açıkça opak ve tema arka planına bağlı.
 - Menü öğeleri, hover ve seçili durum renkleri hard-coded renklerden çıkarılarak Tema paletine bağlandı.

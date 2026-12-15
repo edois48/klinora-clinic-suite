@@ -26,9 +26,10 @@ public final class VisitorThemeCapture {
         });
         Thread.sleep(700);
         MainFrame frame=holder[0];
-        Rectangle b=frame.getBounds();
-        BufferedImage image=new Robot().createScreenCapture(b);
-        String name=dark?"VitaCore-5.17-Ziyaretci-Koyu-Tema.png":"VitaCore-5.17-Ziyaretci-Acik-Tema.png";
+        JRootPane root=frame.getRootPane();
+        BufferedImage image=new BufferedImage(root.getWidth(),root.getHeight(),BufferedImage.TYPE_INT_ARGB);
+        Graphics2D graphics=image.createGraphics();root.printAll(graphics);graphics.dispose();
+        String name=dark?"Klinora-5.17-Ziyaretci-Koyu-Tema.png":"Klinora-5.17-Ziyaretci-Acik-Tema.png";
         ImageIO.write(image,"png",new File("onizlemeler",name));
         SwingUtilities.invokeAndWait(frame::dispose);
         System.exit(0);

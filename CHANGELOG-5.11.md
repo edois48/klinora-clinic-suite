@@ -1,4 +1,4 @@
-# VitaCore Klinik 5.11
+# Klinora Klinik 5.11
 
 - Soft ve çok renkli marka paleti: petrol, adaçayı, yavru ağzı/mercan, pudra, lila/lavanta, gök mavisi, turkuaz ve amber tonları.
 - Açık ve koyu temada Swing yüzeyleri, yazılar, seçimler, açılır listeler, popup menüler ve kaydırma alanları merkezi tema sistemine bağlandı.

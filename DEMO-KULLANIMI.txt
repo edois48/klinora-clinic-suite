@@ -1,7 +1,7 @@
 VITACORE KLINIK 4.0 - HIZLI DEMO
 
 1) ZIP dosyasini cikartin.
-2) VitaCore-Desktop klasorune girin.
+2) klinora-clinic-suite klasorune girin.
 3) JDK 17 veya ustu kurulu Windows bilgisayarda run-demo.bat dosyasina cift tiklayin.
 4) Uygulama dogrudan ziyaretci ana sayfasinda acilir.
 5) Doktorlar, poliklinikler ve hakkimizda sayfalari giris yapmadan incelenebilir.

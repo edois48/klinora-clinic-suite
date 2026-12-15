@@ -1,4 +1,4 @@
-# VitaCore Klinik 5.7 – Sürüm Notları
+# Klinora Klinik 5.7 – Sürüm Notları
 
 ## Kullanıcıya yönelik yenilikler
 - Logo hem üst çubukta hem yan menüde ana sayfaya dönüş kısayoludur.
@@ -8,10 +8,10 @@
 - Kurumsal bağlantılar Hakkımızda, Misyon/Vizyon, Doktorlarımız, Poliklinikler, Randevu, Hasta Sağlık Dosyası, Tahliller ve İletişim sayfalarına yönlenir.
 
 ## Referans incelemesi
-Acıbadem'in kurumsal bilgiler sayfasındaki misyon, vizyon ve değerler düzeni; Memorial'ın kurumsal tanıtım ve ana sayfa alt bilgi grupları; Çevre Hastanesi'nin Kurumsal/Doktorlar/Bölümler/İletişim gezinme yapısı incelendi. VitaCore için içerik başlıkları ve bağlantı hiyerarşisi uyarlandı; başka kurumların metinleri kopyalanmadı.
+Acıbadem'in kurumsal bilgiler sayfasındaki misyon, vizyon ve değerler düzeni; Memorial'ın kurumsal tanıtım ve ana sayfa alt bilgi grupları; Çevre Hastanesi'nin Kurumsal/Doktorlar/Bölümler/İletişim gezinme yapısı incelendi. Klinora için içerik başlıkları ve bağlantı hiyerarşisi uyarlandı; başka kurumların metinleri kopyalanmadı.
 
 ## Önemli sınırlar
-- VitaCore adresi, telefon numarası ve e-posta örnek/demo veridir; gerçek kurum bilgileriyle değiştirilmelidir.
+- Klinora adresi, telefon numarası ve e-posta örnek/demo veridir; gerçek kurum bilgileriyle değiştirilmelidir.
 - İletişim formu bu sürümde e-posta göndermez.
 - Vizyon/misyon metinleri demo kurum metnidir, gerçek bir sağlık kuruluşunun onaylı kurumsal beyanı değildir.
 - Proje Java Swing masaüstü uygulamasıdır; web sitesindeki tüm etkileşimler birebir web deneyimi olarak uygulanamaz.

@@ -1,15 +1,15 @@
-# VitaCore Klinik 4.4 — Kampüsüm Nerede paleti ve tema düzeltmeleri
+# Klinora Klinik 4.4 — Kampüsüm Nerede paleti ve tema düzeltmeleri
 
 ## Görsel sistem
-- Kampüsüm Nerede sunumunda kullanılan koyu ördek yeşili + yavru ağzı yaklaşımı VitaCore markasına uyarlanarak ana renk ailesi yapıldı.
+- Kampüsüm Nerede sunumunda kullanılan koyu ördek yeşili + yavru ağzı yaklaşımı Klinora markasına uyarlanarak ana renk ailesi yapıldı.
 - İkincil tonlar adaçayı, taş, duman mavisi, mürdüm, kil/terracotta, bronz ve yumuşak pembe olarak çeşitlendirildi.
 - Açık/koyu temada metin, yüzey, kenarlık ve vurgu renkleri ayrı ayrı tanımlandı.
 - Açılır seçim kutuları için tema uyumlu liste hücresi renderer'ı eklendi; açılır listenin arka planı, seçili satırı ve yazı rengi artık açık/koyu temaya bağlanıyor.
 - Swing Look-and-Feel varsayılanlarına ComboBox, PopupMenu ve MenuItem renkleri eklendi.
 
 ## Örnek çalışmaların kullanımı
-- Kullanıcının gönderdiği `ntp.zip` içindeki `Tema`, `ModernButon`, `YuvarlakPanel`, `ArkaPlanTasarimi`, `MetinKutusuTasarimi`, `TabloTasarimi` ve `KartPanelTasarimi` örneklerinin yaklaşımı korunarak VitaCore bileşenlerine uyarlanmıştır.
-- Gönderilen VitaCore web arayüz kolajındaki açık/koyu tema eşliği, fotoğraflı hizmet alanları, doktor kartları ve ana sayfa hiyerarşisi masaüstü Swing düzeni için referans alınmıştır.
+- Kullanıcının gönderdiği `ntp.zip` içindeki `Tema`, `ModernButon`, `YuvarlakPanel`, `ArkaPlanTasarimi`, `MetinKutusuTasarimi`, `TabloTasarimi` ve `KartPanelTasarimi` örneklerinin yaklaşımı korunarak Klinora bileşenlerine uyarlanmıştır.
+- Gönderilen Klinora web arayüz kolajındaki açık/koyu tema eşliği, fotoğraflı hizmet alanları, doktor kartları ve ana sayfa hiyerarşisi masaüstü Swing düzeni için referans alınmıştır.
 - Doktor ve poliklinik görsel havuzu korundu. 30 doktor görseli ve 11 bölüm görseli hash kontrolünde birbirinden farklıdır.
 
 ## Mevcut iş akışları

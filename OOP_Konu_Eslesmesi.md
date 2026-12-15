@@ -1,8 +1,8 @@
-# NTP PDF ve ntp.zip örneklerinin VitaCore'daki karşılıkları
+# NTP PDF ve ntp.zip örneklerinin Klinora'daki karşılıkları
 
 Bu not, yüklenen **Nesne Tabanlı Programlama Sınav Hazırlık** PDF'si ve `ntp.zip` içindeki örnek tasarım sınıflarının masaüstü projede nerede kullanıldığını gösterir.
 
-| Kaynak örneği / konu | VitaCore karşılığı |
+| Kaynak örneği / konu | Klinora karşılığı |
 |---|---|
 | `Tema.java` | `vitacore.ui.components.Tema` – açık/koyu tema renkleri |
 | `ModernButon.java` | `ModernButon` – yuvarlak köşeli, hover efektli Swing butonu |

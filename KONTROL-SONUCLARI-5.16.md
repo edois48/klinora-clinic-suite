@@ -1,4 +1,4 @@
-# VitaCore Klinik 5.16 – Kontrol Sonuçları
+# Klinora Klinik 5.16 – Kontrol Sonuçları
 
 - Java kaynakları `javac --release 17` ile derlendi.
 - `SelfTest`: 33/33 başarılı.

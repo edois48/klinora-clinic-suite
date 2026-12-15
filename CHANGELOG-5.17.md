@@ -1,4 +1,4 @@
-# VitaCore Klinik 5.17 – Masaüstü okunabilirlik düzeltmesi
+# Klinora Klinik 5.17 – Masaüstü okunabilirlik düzeltmesi
 
 - Ziyaretçi giriş ve kayıt eylemleri yan yana, özel Java Swing çizimiyle sunulur.
 - Her iki temada da giriş/kayıt metni beyaz, koyu ve farklı renkli buton yüzeylerinde çizilir.

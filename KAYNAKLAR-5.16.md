@@ -1,4 +1,4 @@
-# VitaCore Klinik 5.16 – Sağlık Bilgi Merkezi Kaynakları
+# Klinora Klinik 5.16 – Sağlık Bilgi Merkezi Kaynakları
 
 Bu sürümde ana sayfa ve ilgili Java Swing bilgi panellerinde kullanılan kurumsal kaynaklar:
 

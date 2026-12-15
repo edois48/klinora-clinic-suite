@@ -1,4 +1,4 @@
-# VitaCore Klinik 5.4 – Sürüm Notları
+# Klinora Klinik 5.4 – Sürüm Notları
 
 Bu sürüm 5.3 üzerine hazırlanmıştır. Ana sayfa ve kurumsal tanıtım alanı zenginleştirilmiş, yapay olarak oluşturulmuş klinik dış cephe görseli eklenmiş ve hasta oturumundaki sağlık geçmişi ekranı veritabanındaki ziyaret/tahlil kayıtlarını kullanacak şekilde iyileştirilmiştir.
 

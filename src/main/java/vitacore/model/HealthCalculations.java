@@ -4,7 +4,7 @@ import java.util.LinkedHashMap;
 import java.util.Locale;
 import java.util.Map;
 
-/** VitaCore icin genel bilgilendirme hesaplari; klinik tani/tedavi amacli degildir. */
+/** Klinora icin genel bilgilendirme hesaplari; klinik tani/tedavi amacli degildir. */
 public final class HealthCalculations {
     private HealthCalculations() {}
 

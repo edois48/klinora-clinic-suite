@@ -1,7 +1,7 @@
-# VitaCore Klinik 5.4 – Klinik Deneyimi ve Görsel Yenileme
+# Klinora Klinik 5.4 – Klinik Deneyimi ve Görsel Yenileme
 
 ## Eklenenler
-- VitaCore Klinik için yapay olarak oluşturulmuş dış cephe konsept görseli eklendi.
+- Klinora Klinik için yapay olarak oluşturulmuş dış cephe konsept görseli eklendi.
 - Ana sayfaya klinik tanıtım ve sağlık bilgi merkezine hızlı erişim alanı eklendi.
 - Hakkımızda sayfası fotoğraf odaklı kurumsal tanıtım düzenine geçirildi.
 - Hasta oturumu için Sağlık Geçmişim ekranı, veritabanındaki ziyaret ve tahlil kayıtlarını göstermeye göre düzenlendi.

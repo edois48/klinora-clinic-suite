@@ -1,6 +1,8 @@
-# VitaCore Klinik — Java Swing Masaüstü Otomasyonu 5.18
+# Klinora Klinik — Java Swing Masaüstü Otomasyonu 5.18
 
 Bu sürüm Java Swing masaüstü klinik otomasyonunun devamıdır. Java Swing/JDBC mimarisi, MySQL şeması, demo verileri, 30 doktor portresi, poliklinik görselleri, klinik fotoğrafları, yüksek çözünürlüklü logo ve mevcut modüller korunmuştur. 5.18 ile poliklinik-hekim filtrelemesi, aylık sağlık takvimi, sıkça sorulan sorular, tıklanabilir sağlık kütüphanesi, genişletilmiş ilaç/dermokozmetik/takviye içerikleri, doktor atıflı değerlendirmeler, koyu tema menü kontrastı ve yüksek kaliteli görsel ölçekleme tamamlanmıştır.
+
+Klinora marka paketi `assets/brand/logo.png`, `logo-mark.png` ve `klinora-*` klinik görsellerini içerir. Masaüstü arayüzü yeni logoyu, dış cephe fotoğrafını ve danışma fotoğrafını kullanır.
 
 ## 5.11 güncellemeleri
 - Renk paleti daha soft hale getirildi: dumanlı petrol, adaçayı, pudra mercan/yavru ağzı, lavanta, gök mavisi ve yumuşak amber; her vurgu rengi işlevine göre kullanılır.
@@ -57,13 +59,13 @@ Bu sürüm Java Swing masaüstü klinik otomasyonunun devamıdır. Java Swing/JD
 - Hasta rolünün bağlantı ayarlarına erişimi kapalıdır.
 
 ## Kurulum
-1. ZIP'i çıkarın ve IntelliJ IDEA'da `VitaCore-Desktop` klasörünü açın.
+1. ZIP'i çıkarın ve IntelliJ IDEA'da `klinora-clinic-suite` klasörünü açın.
 2. JDK 17+ seçin ve Maven projelerini yenileyin.
-3. XAMPP MySQL'i başlatın. İlk kurulumda `database/VitaCore_Desktop_Kurulum.sql` dosyasını phpMyAdmin üzerinden içe aktarın. Mevcut veritabanınızdaki verileri yedeklemeden kurulum SQL'ini tekrar çalıştırmayın.
+3. XAMPP MySQL'i başlatın. İlk kurulumda `database/Klinora_Desktop_Kurulum.sql` dosyasını phpMyAdmin üzerinden içe aktarın. Mevcut veritabanınızdaki verileri yedeklemeden kurulum SQL'ini tekrar çalıştırmayın.
 4. Gerekirse `config-example.properties` dosyasını örnek alarak `config/database.properties` oluşturun.
 5. `src/main/java/vitacore/Main.java` dosyasını çalıştırın. MySQL gerektirmeyen görsel demo için `run-demo.bat` kullanılabilir.
 
-Varsayılan yerel bağlantı: `127.0.0.1:3306`, veritabanı `vitacore_db`, kullanıcı `root`, şifre boş.
+Varsayılan yerel bağlantı: `127.0.0.1:3306`, mevcut kurulumlarla uyumluluk için veritabanı `vitacore_db`, kullanıcı `root`, şifre boş. Bu eski teknik veritabanı adı değiştirilmemiştir; mevcut veri ve bağlantı ayarları korunur.
 
 ## Demo sınırları
 - Doktor portreleri ve örnek hasta/randevu kayıtları temsili/kurgusaldır. Kurum adresi, telefon, tarihçe ve biyografiler gerçek kurum bilgileriyle değiştirilmeden gerçek bilgi olarak yayımlanmamalıdır.
@@ -119,6 +121,6 @@ Ziyaretçi görünümünde artık tüm menü modülleri örnek verilerle salt-ok
 - Sağlık Kütüphanesi başlıkları ayrı ayrıntı pencereleri açar.
 - Dermokozmetik, ilaç ve vitamin/takviye rehberleri yeni görseller ve daha ayrıntılı bilgilendirme kartları içerir.
 - Hasta değerlendirmelerinde ilgili hekim ve branş bilgisi yer alır.
-- Giriş ekranında `bashekim` veya `başhekim` kullanıcı adı ve ilk kurulum parolası `123456` kullanılabilir. Bu hesap yalnızca `database/VitaCore_Desktop_Kurulum.sql` içe aktarıldığında oluşur. İlk girişten sonra parolayı değiştirin.
+- Giriş ekranında `bashekim` veya `başhekim` kullanıcı adı ve ilk kurulum parolası `123456` kullanılabilir. Bu hesap yalnızca `database/Klinora_Desktop_Kurulum.sql` içe aktarıldığında oluşur. İlk girişten sonra parolayı değiştirin.
 - Kayıt ekranı kaydırılabilir; doğrulama hataları ayrı uyarı penceresinde gösterilir.
 - Açık/koyu temada üst menü, popup menü ve aksiyon butonları temaya bağlanmıştır.

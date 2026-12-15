@@ -1,4 +1,4 @@
-# VitaCore Klinik 5.14 – Menü okunabilirliği ve hasta güvenliği
+# Klinora Klinik 5.14 – Menü okunabilirliği ve hasta güvenliği
 
 ## Ekran görüntüsündeki hata
 Windows sistem Look & Feel'i, sol menüdeki standart `JButton` yüzeyini kendi renkleriyle boyayarak açık renkli buton zemini ve görünmeyen/kontrastı düşük yazı oluşturabiliyordu. Sorun, yalnızca tema renklerini tekrar atamakla çözülmüyordu.

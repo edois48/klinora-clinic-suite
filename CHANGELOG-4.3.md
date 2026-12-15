@@ -1,4 +1,4 @@
-# VitaCore Klinik 4.3 — Grafik ve gösterge paneli son düzenlemesi
+# Klinora Klinik 4.3 — Grafik ve gösterge paneli son düzenlemesi
 
 ## Grafik iyileştirmeleri
 - Haftalık klinik akışı grafiği daha okunaklı eksen çizgileri ve 0–100 ölçeğiyle yeniden çizildi.

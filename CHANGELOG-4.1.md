@@ -1,4 +1,4 @@
-# VitaCore Klinik 4.1 — Tema ve Poliklinik Bilgi Güncellemesi
+# Klinora Klinik 4.1 — Tema ve Poliklinik Bilgi Güncellemesi
 
 ## Görsel sistem
 - Logo ile uyumlu derin lacivert ve turkuaz ana marka ekseni korundu.

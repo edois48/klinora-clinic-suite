@@ -18,16 +18,16 @@ public final class PreviewCapture {
     private static final File OUT = new File("onizlemeler");
     private record Shot(String page,String file,int width,int height,boolean dark) {}
     private static final Shot[] SHOTS={
-        new Shot("dashboard","VitaCore-Swing-Ana-Panel.png",1440,900,false),
-        new Shot("departments","VitaCore-Swing-Poliklinikler.png",1440,900,false),
-        new Shot("doctors","VitaCore-Swing-Doktorlar.png",1440,900,false),
-        new Shot("appointments","VitaCore-Swing-Randevular.png",1440,900,false),
-        new Shot("dashboard","VitaCore-Swing-Karanlik-Tema.png",1440,900,true),
-        new Shot("dashboard","VitaCore-Swing-Kucuk-Ekran.png",1000,760,false),
-        new Shot("assistant","VitaCore-Swing-Akilli-Asistan.png",1440,900,false),
-        new Shot("wellness","VitaCore-Swing-Saglikli-Yasam.png",1440,900,false),
-        new Shot("news","VitaCore-Swing-WHO-Saglik-Gundemi.png",1440,900,false),
-        new Shot("dermo","VitaCore-Swing-Dermokozmetik.png",1440,900,false)
+        new Shot("dashboard","Klinora-Swing-Ana-Panel.png",1440,900,false),
+        new Shot("departments","Klinora-Swing-Poliklinikler.png",1440,900,false),
+        new Shot("doctors","Klinora-Swing-Doktorlar.png",1440,900,false),
+        new Shot("appointments","Klinora-Swing-Randevular.png",1440,900,false),
+        new Shot("dashboard","Klinora-Swing-Karanlik-Tema.png",1440,900,true),
+        new Shot("dashboard","Klinora-Swing-Kucuk-Ekran.png",1000,760,false),
+        new Shot("assistant","Klinora-Swing-Akilli-Asistan.png",1440,900,false),
+        new Shot("wellness","Klinora-Swing-Saglikli-Yasam.png",1440,900,false),
+        new Shot("news","Klinora-Swing-WHO-Saglik-Gundemi.png",1440,900,false),
+        new Shot("dermo","Klinora-Swing-Dermokozmetik.png",1440,900,false)
     };
     private PreviewCapture() {}
     public static void main(String[] args) {
@@ -39,7 +39,7 @@ public final class PreviewCapture {
         if (index >= SHOTS.length) {
             Tema.koyuTema(false);
             LoginDialog login = new LoginDialog(null,new DatabaseService(DbConfig.load()),session->{},"Randevu oluşturmak ve kişisel işlemlere erişmek için giriş yapın.",false);
-            new Timer(1800, e -> { save(login,"VitaCore-Swing-Giris.png"); ((Timer)e.getSource()).stop(); login.dispose(); captureRegister(); }).start();
+            new Timer(1800, e -> { save(login,"Klinora-Swing-Giris.png"); ((Timer)e.getSource()).stop(); login.dispose(); captureRegister(); }).start();
             login.setVisible(true);
             return;
         }
@@ -55,11 +55,21 @@ public final class PreviewCapture {
     }
     private static void captureRegister(){
         LoginDialog register=new LoginDialog(null,new DatabaseService(DbConfig.load()),session->{},"Yeni hasta hesabınızı oluşturun.",true);
-        new Timer(1800,e->{save(register,"VitaCore-Swing-Kayit.png");((Timer)e.getSource()).stop();register.dispose();System.exit(0);}).start();
+        new Timer(1800,e->{save(register,"Klinora-Swing-Kayit.png");((Timer)e.getSource()).stop();register.dispose();System.exit(0);}).start();
         register.setVisible(true);
     }
     private static void save(Window window, String file) {
-        try { Rectangle bounds=window.getBounds(); BufferedImage image=new Robot().createScreenCapture(bounds); ImageIO.write(image,"png",new File(OUT,file)); }
+        try {
+            BufferedImage image;
+            if(window instanceof Dialog) {
+                image=new Robot().createScreenCapture(window.getBounds());
+            } else {
+                JRootPane root=((RootPaneContainer)window).getRootPane();
+                image=new BufferedImage(root.getWidth(),root.getHeight(),BufferedImage.TYPE_INT_ARGB);
+                Graphics2D graphics=image.createGraphics();root.printAll(graphics);graphics.dispose();
+            }
+            ImageIO.write(image,"png",new File(OUT,file));
+        }
         catch(Exception ex) { ex.printStackTrace(); }
     }
 }

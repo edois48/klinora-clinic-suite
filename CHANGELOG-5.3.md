@@ -1,4 +1,4 @@
-# VitaCore Klinik 5.3 – Genişletilmiş VitaCore
+# Klinora Klinik 5.3 – Genişletilmiş Klinora
 
 Önceki tüm ekranlar, sağlık takvimi, erişim-denetim ekran taslağı ve ana sayfada renkli sağlık/uzmanlık merkezi kısayolları.
 
